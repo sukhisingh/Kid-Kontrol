@@ -1,0 +1,20 @@
+# XcodeGen output — project.yml is the source of truth
+*.xcodeproj
+*.xcworkspace
+Config/Generated/
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+*.swp
